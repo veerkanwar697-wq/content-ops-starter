@@ -1,35 +1,34 @@
 ---
-title: Memberships
-slug: memberships
+title: Pricing
+slug: pricing
 sections:
-  - type: PricingSection
-    title:
-      text: Memberships built for premium shopping
+  - title:
+      text: Flexible Pricing
       color: text-dark
       styles:
         self:
           textAlign: center
       type: TitleBlock
-    subtitle: Unlock concierge support, priority shipping, and exclusive drops.
+    subtitle: This is the subtitle for the pricing section
     plans:
-      - type: PricingPlan
-        title: Studio Member
-        price: $18
-        details: per month
+      - title: Developers
+        price: Free
+        details: No credit card required
         description: >-
-          Priority access to new drops, early sales, and members-only bundles.
+          Sed ut perspiciatis unde omnis, iste natus error sit voluptatem
+          accusantium doloremque.
         features:
-          - 48-hour delivery guarantee
-          - Early access to launches
-          - Free returns + extended warranty
-          - VIP concierge support
+          - Feature one
+          - Feature two
+          - Feature three
+          - Feature four
         image:
           url: /images/abstract-feature1.svg
-          altText: Studio Member plan
+          altText: Pricing plan 1
           type: ImageBlock
         actions:
-          - label: Start Studio Member
-            url: /shop
+          - label: Try for free
+            url: /
             icon: arrowRight
             iconPosition: right
             style: secondary
@@ -43,24 +42,25 @@ sections:
               - pl-6
               - pr-6
             borderRadius: large
-      - type: PricingPlan
-        title: Creator Plus
-        price: $49
+        type: PricingPlan
+      - title: Professional
+        price: $99
         details: per month
         description: >-
-          Perfect for teams and studios managing multi-device workflows.
+          Sed ut perspiciatis unde omnis, iste natus error sit voluptatem
+          accusantium doloremque.
         features:
-          - Unlimited priority shipping
-          - AI merchandising credits
-          - Dedicated onboarding session
-          - Quarterly gear refresh kit
+          - Feature one
+          - Feature two
+          - Feature three
+          - Feature four
         image:
           url: /images/abstract-feature2.svg
-          altText: Creator Plus plan
+          altText: Pricing plan 2
           type: ImageBlock
         actions:
-          - label: Join Creator Plus
-            url: /shop
+          - label: Try for free
+            url: /
             icon: arrowRight
             iconPosition: right
             style: secondary
@@ -74,24 +74,26 @@ sections:
               - pl-6
               - pr-6
             borderRadius: large
-      - type: PricingPlan
-        title: Enterprise Partner
+        type: PricingPlan
+      - title: Enterprise
         price: Custom
-        details: annual agreement
+        details: per month
         description: >-
-          Dedicated merchandising, SLAs, and global fulfillment support.
+          Sed ut perspiciatis unde omnis iste natus error sit voluptatem
+          accusantium doloremque laudantium, totam rem aperiam.
         features:
-          - Strategic merchandising team
-          - Global inventory optimization
-          - Custom API and data feeds
-          - Executive support channel
+          - Feature one
+          - Feature two
+          - Feature three
+          - Feature four
+          - Feature five
         image:
           url: /images/abstract-feature3.svg
-          altText: Enterprise Partner plan
+          altText: Pricing plan 3
           type: ImageBlock
         actions:
-          - label: Talk to sales
-            url: /support
+          - label: Contact us
+            url: /
             icon: arrowRight
             iconPosition: right
             style: secondary
@@ -105,15 +107,18 @@ sections:
               - pl-6
               - pr-6
             borderRadius: large
+        type: PricingPlan
     colors: bg-light-fg-dark
     styles:
       self:
         justifyContent: center
       subtitle:
         textAlign: center
+    type: PricingSection
 seo:
-  metaTitle: Memberships - Aetherline Commerce
-  metaDescription: Membership tiers for priority shipping, concierge support, and exclusive product drops.
+  metaTitle: Pricing - Demo site
+  metaDescription: This is the pricing page built with Netlify Create.
+  socialImage: /images/main-hero.jpg
   type: Seo
 type: PageLayout
 ---
