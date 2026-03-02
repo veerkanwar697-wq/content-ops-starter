@@ -1,67 +1,144 @@
 ---
-title: Careers
-slug: careers
+title: Support
+slug: support
 sections:
-  - title:
-      text: A team that works closely together
+  - type: GenericSection
+    badge:
+      label: Support center
+      color: text-primary
+      type: Badge
+    title:
+      text: Order tracking, returns, and concierge help
       color: text-dark
-      styles:
-        self:
-          textAlign: center
       type: TitleBlock
-    subtitle: Section subtitle
-    text: >
-      There are many variations of passages of Lorem Ipsum available, but the
-      majority have suffered alteration in some form, by injected humour, or
-      randomised words which don't look even slightly believable. If you are
-      going to use a passage of Lorem Ipsum, you need to be sure there isn't
-      anything embarrassing hidden in the middle of text.
+    subtitle: Real humans, fast answers.
+    text: >-
+      Get instant updates on delivery windows, returns status, and warranty claims.
+      Aetherline Concierge is available 7 days a week for members and enterprise partners.
     actions:
-      - label: See open positions
-        url: /
+      - label: Track an order
+        url: /support
+        showIcon: true
         icon: arrowRight
         iconPosition: right
         style: primary
         type: Button
+      - label: Start a return
+        url: /support
+        showIcon: false
+        icon: arrowRight
+        iconPosition: right
+        style: secondary
+        type: Button
+    media:
+      url: /images/hero.svg
+      altText: Support overview
+      type: ImageBlock
     colors: bg-neutral-fg-dark
     styles:
       self:
         padding:
-          - pt-40
-          - pl-4
-          - pb-40
-          - pr-4
+          - pt-16
+          - pl-16
+          - pb-16
+          - pr-16
         alignItems: center
-        flexDirection: row-reverse
-        justifyContent: center
-      text:
-        textAlign: center
-      subtitle:
-        textAlign: center
-    type: GenericSection
-    backgroundImage:
-      type: BackgroundImage
-      altText: altText of the image
-      backgroundSize: cover
-      backgroundPosition: center
-      backgroundRepeat: no-repeat
-      opacity: 100
-      url: /images/abstract-background.svg
-  - title:
-      text: Meet the team
+        flexDirection: row
+  - type: FeaturedItemsSection
+    title:
+      text: Support topics
       color: text-dark
-      styles:
-        self:
-          textAlign: center
       type: TitleBlock
-    people:
-      - content/data/person1.json
-      - content/data/person2.json
-      - content/data/person3.json
-      - content/data/person4.json
-      - content/data/person5.json
-      - content/data/person6.json
+    subtitle: Quick paths to the help you need.
     variant: three-col-grid
+    items:
+      - type: FeaturedItem
+        title: Shipping windows
+        subtitle: Delivery estimates and carrier updates
+        text: >-
+          Real-time tracking with live delivery windows and route updates.
+        image:
+          url: /images/icon1.svg
+          altText: Shipping icon
+          type: ImageBlock
+        colors: bg-light-fg-dark
+        styles:
+          self:
+            padding:
+              - pt-6
+              - pb-6
+              - pl-6
+              - pr-6
+            borderRadius: large
+      - type: FeaturedItem
+        title: Returns automation
+        subtitle: Instant exchanges and credits
+        text: >-
+          QR-based returns with instant credit, drop-off, or pickup scheduling.
+        image:
+          url: /images/icon2.svg
+          altText: Returns icon
+          type: ImageBlock
+        colors: bg-light-fg-dark
+        styles:
+          self:
+            padding:
+              - pt-6
+              - pb-6
+              - pl-6
+              - pr-6
+            borderRadius: large
+      - type: FeaturedItem
+        title: Warranty coverage
+        subtitle: Repairs and replacements
+        text: >-
+          Manage coverage, submit claims, and arrange replacements in minutes.
+        image:
+          url: /images/icon3.svg
+          altText: Warranty icon
+          type: ImageBlock
+        colors: bg-light-fg-dark
+        styles:
+          self:
+            padding:
+              - pt-6
+              - pb-6
+              - pl-6
+              - pr-6
+            borderRadius: large
+    colors: bg-neutralAlt-fg-dark
+    styles:
+      self:
+        padding:
+          - pt-16
+          - pl-16
+          - pb-16
+          - pr-16
+        justifyContent: center
+  - type: FeaturedItemsSection
+    title:
+      text: Frequently asked questions
+      color: text-dark
+      type: TitleBlock
+    subtitle: Answers to the most common requests.
+    variant: toggle-list
+    items:
+      - type: FeaturedItem
+        title: How do I change my delivery address?
+        text: >-
+          Update delivery details within 60 minutes of purchase in the order dashboard.
+      - type: FeaturedItem
+        title: When does the warranty start?
+        text: >-
+          Coverage begins on delivery date and extends for two years for members.
+      - type: FeaturedItem
+        title: Can I split my order into two locations?
+        text: >-
+          Yes. Split shipments are supported for multi-location teams at checkout.
+      - type: FeaturedItem
+        title: Do you offer enterprise support?
+        text: >-
+          Enterprise partners receive a dedicated success manager and 24/7 escalation line.
     colors: bg-light-fg-dark
     styles:
       self:
@@ -71,97 +148,44 @@ sections:
           - pb-16
           - pr-16
         justifyContent: center
-      subtitle:
-        textAlign: center
-    type: FeaturedPeopleSection
-  - title:
-      text: Open positions
+  - type: GenericSection
+    title:
+      text: Need tailored assistance?
       color: text-dark
-      styles:
-        self:
-          textAlign: center
       type: TitleBlock
-    subtitle: Subtitle goes here
-    items:
-      - title: Account Executive
-        subtitle: Sales
-        text: >-
-          Sed ut perspiciatis unde omnis iste natus error sit voluptatem
-          accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae.
-          explicabo.
-        colors: bg-neutral-fg-dark
-        styles:
-          self:
-            padding:
-              - pt-8
-              - pl-8
-              - pb-8
-              - pr-8
-            textAlign: left
-            borderRadius: x-large
-            flexDirection: row
-            justifyContent: center
-        type: FeaturedItem
-      - title: Open Source Engineer
-        subtitle: Marketing
-        text: >-
-          Sed ut perspiciatis unde omnis iste natus error sit voluptatem
-          accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae.
-          explicabo.
-        colors: bg-neutral-fg-dark
-        styles:
-          self:
-            padding:
-              - pt-8
-              - pl-8
-              - pb-8
-              - pr-8
-            textAlign: left
-            borderRadius: x-large
-            flexDirection: row
-            justifyContent: center
-        type: FeaturedItem
-      - title: Senior Software Engineer
-        subtitle: Engineering
-        text: >-
-          Sed ut perspiciatis unde omnis iste natus error sit voluptatem
-          accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae.
-          explicabo.
-        colors: bg-neutral-fg-dark
-        styles:
-          self:
-            padding:
-              - pt-8
-              - pl-8
-              - pb-8
-              - pr-8
-            borderRadius: x-large
-            flexDirection: row
-        type: FeaturedItem
+    subtitle: Concierge support is available for members and enterprise teams.
     actions:
-      - label: Apply now
-        url: /
+      - label: Contact concierge
+        url: /support
+        showIcon: true
         icon: arrowRight
         iconPosition: right
         style: primary
         type: Button
-    variant: toggle-list
-    colors: bg-light-fg-dark
+      - label: Explore memberships
+        url: /memberships
+        showIcon: false
+        icon: arrowRight
+        iconPosition: right
+        style: secondary
+        type: Button
+    media:
+      url: /images/main-hero.svg
+      altText: Concierge support
+      type: ImageBlock
+    colors: bg-neutral-fg-dark
     styles:
       self:
+        alignItems: center
+        flexDirection: row-reverse
         padding:
-          - pb-40
           - pt-16
-          - pl-3
-          - pr-3
-        justifyContent: center
-      subtitle:
-        textAlign: center
-    type: FeaturedItemsSection
+          - pb-16
+          - pl-16
+          - pr-16
 seo:
-  metaTitle: Careers - Demo site
-  metaDescription: This is the careers page built with Netlify Create.
-  socialImage: /images/main-hero.jpg
+  metaTitle: Support - Aetherline Commerce
+  metaDescription: Order tracking, returns automation, and concierge support for Aetherline Commerce.
   type: Seo
 type: PageLayout
 ---
