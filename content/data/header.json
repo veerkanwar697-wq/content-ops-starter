@@ -1,7 +1,7 @@
 {
     "logo": {
         "url": "/images/logo-dark.svg",
-        "altText": "Aetherline Commerce logo",
+        "altText": "Logo dark",
         "styles": {
             "self": {
                 "margin": ["mr-3"]
@@ -11,53 +11,77 @@
     },
     "primaryLinks": [
         {
-            "label": "Shop",
-            "url": "/shop",
+            "label": "Pricing",
+            "url": "/pricing",
             "icon": "arrowRight",
             "iconPosition": "right",
             "style": "secondary",
             "type": "Link"
         },
         {
-            "label": "Memberships",
-            "url": "/memberships",
-            "icon": "arrowRight",
-            "iconPosition": "right",
-            "style": "secondary",
-            "type": "Link"
-        },
-        {
-            "label": "Support",
-            "url": "/support",
-            "icon": "arrowRight",
-            "iconPosition": "right",
-            "style": "secondary",
-            "type": "Link"
-        },
-        {
-            "label": "Journal",
-            "altText": "Journal",
+            "label": "Blog",
+            "altText": "Blog",
             "url": "/blog",
             "icon": "arrowRight",
             "iconPosition": "right",
             "style": "secondary",
             "type": "Link"
+        },
+        {
+            "label": "Careers",
+            "altText": "Careers page",
+            "url": "/careers",
+            "icon": "arrowRight",
+            "iconPosition": "right",
+            "style": "secondary",
+            "type": "Link"
+        },
+        {
+            "label": "Dropdown",
+            "altText": "Dropdown",
+            "links": [
+                {
+                    "label": "Dropdown item",
+                    "url": "/",
+                    "icon": "arrowRight",
+                    "iconPosition": "right",
+                    "style": "secondary",
+                    "type": "Link"
+                },
+                {
+                    "label": "Dropdown item",
+                    "url": "/",
+                    "icon": "arrowRight",
+                    "iconPosition": "right",
+                    "style": "secondary",
+                    "type": "Link"
+                },
+                {
+                    "label": "Dropdown item",
+                    "url": "/",
+                    "icon": "arrowRight",
+                    "iconPosition": "right",
+                    "style": "secondary",
+                    "type": "Link"
+                }
+            ],
+            "labelStyle": "secondary",
+            "type": "SubNav"
         }
     ],
     "secondaryLinks": [
         {
-            "label": "Account",
-            "altText": "Account",
-            "url": "/support",
+            "label": "Sign up",
+            "altText": "Sign up",
+            "url": "https://app.netlify.com/signup",
             "icon": "arrowRight",
             "iconPosition": "right",
             "style": "secondary",
             "type": "Button"
         },
         {
-            "label": "Cart",
-            "altText": "Cart",
-            "url": "/shop",
+            "label": "Log in",
+            "url": "/",
             "icon": "arrowRight",
             "iconPosition": "right",
             "style": "primary",
