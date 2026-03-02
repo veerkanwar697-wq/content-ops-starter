@@ -1,33 +1,33 @@
 {
     "logo": {
         "url": "/images/logo-white.svg",
-        "altText": "Logo light",
+        "altText": "Aetherline Commerce logo",
         "type": "ImageBlock"
     },
-    "text": "A description of your brand",
+    "text": "Premium ecommerce experiences with AI merchandising and smart fulfillment.",
     "primaryLinks": {
-        "title": "Product",
+        "title": "Shop",
         "links": [
             {
-                "label": "Features",
-                "altText": "Features page",
-                "url": "/",
+                "label": "All products",
+                "altText": "All products",
+                "url": "/shop",
                 "icon": "arrowRight",
                 "iconPosition": "right",
                 "style": "secondary",
                 "type": "Link"
             },
             {
-                "label": "Pricing",
-                "url": "/pricing",
+                "label": "Memberships",
+                "url": "/memberships",
                 "icon": "arrowRight",
                 "iconPosition": "right",
                 "style": "secondary",
                 "type": "Link"
             },
             {
-                "label": "Documentation",
-                "url": "/",
+                "label": "Studio Pro",
+                "url": "/product-studio-pro",
                 "icon": "arrowRight",
                 "iconPosition": "right",
                 "style": "secondary",
@@ -40,16 +40,16 @@
         "title": "Company",
         "links": [
             {
-                "label": "Careers",
-                "altText": "careers page",
-                "url": "/careers",
+                "label": "Support",
+                "altText": "Support",
+                "url": "/support",
                 "icon": "arrowRight",
                 "iconPosition": "right",
                 "style": "secondary",
                 "type": "Link"
             },
             {
-                "label": "Blog",
+                "label": "Journal",
                 "url": "/blog",
                 "icon": "arrowRight",
                 "iconPosition": "right",
@@ -77,12 +77,6 @@
             "url": "https://www.linkedin.com/company/netlify",
             "icon": "linkedin",
             "type": "Social"
-        },
-        {
-            "altText": "Email link",
-            "url": "/",
-            "icon": "mail",
-            "type": "Social"
         }
     ],
     "legalLinks": [
@@ -96,6 +90,14 @@
         },
         {
             "label": "Privacy",
+            "url": "/",
+            "icon": "arrowRight",
+            "iconPosition": "right",
+            "style": "secondary",
+            "type": "Link"
+        },
+        {
+            "label": "Accessibility",
             "url": "/",
             "icon": "arrowRight",
             "iconPosition": "right",

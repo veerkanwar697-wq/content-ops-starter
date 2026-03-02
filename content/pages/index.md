@@ -3,44 +3,38 @@ title: Home
 slug: /
 sections:
   - type: GenericSection
+    badge:
+      label: New arrivals
+      color: text-primary
+      type: Badge
     title:
-      text: Unblock your team boost your time to production
+      text: Aetherline Commerce for modern storefronts
       color: text-dark
       type: TitleBlock
-    subtitle: Subtitle goes here
-    text: >
-      A Netlify Create website is a git repo that you own. Every code commit is
-      instantly reflected in the visual editor and since every visual edit is a
-      git commit, git workflows and collaboration just work.
+    subtitle: AI-personalized shopping, real-time fulfillment, and premium product storytelling.
+    text: >-
+      Build a high-conversion ecommerce experience with dynamic bundles, predictive restock,
+      and one-tap checkout. Aetherline Commerce powers catalog, merchandising, and logistics
+      from a single control plane.
     actions:
-      - label: Get started
-        altText: ''
-        url: /
-        showIcon: false
-        icon: arrowRight
-        iconPosition: right
-        style: secondary
-        elementId: ''
-        type: Button
-      - label: See Tutorials
-        altText: ''
-        url: /
+      - label: Shop the drop
+        url: /shop
         showIcon: true
         icon: arrowRight
         iconPosition: right
         style: primary
-        elementId: ''
-        type: Link
+        type: Button
+      - label: Explore memberships
+        url: /memberships
+        showIcon: false
+        icon: arrowRight
+        iconPosition: right
+        style: secondary
+        type: Button
     media:
-      url: /images/main-hero.svg
-      altText: Unblock your team boost your time to production preview
-      elementId: ''
+      url: /images/hero.svg
+      altText: Aetherline Commerce storefront preview
       type: ImageBlock
-    badge:
-      label: This is a badge
-      color: text-primary
-      type: Badge
-    elementId: ''
     colors: bg-light-fg-dark
     styles:
       self:
@@ -53,694 +47,452 @@ sections:
           - pr-16
   - type: FeaturedItemsSection
     title:
-      text: Key Benefits
+      text: Best sellers
       color: text-dark
-      styles:
-        self:
-          textAlign: center
       type: TitleBlock
-    subtitle: Subtitle goes here
+    subtitle: Studio-grade gear, tuned for everyday use.
     items:
       - type: FeaturedItem
-        title: 500k
-        subtitle: Numbers Done
+        title: Studio Pro Headphones
+        subtitle: $349 · Adaptive noise + spatial audio
         text: >-
-          Sed ut perspiciatis unde omnis iste natus error sit voluptatem
-          accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae.
-          explicabo.
-        actions: []
-        elementId: null
-        colors: bg-neutralAlt-fg-dark
+          Auto-tuned EQ, 30-hour battery, and smart commute mode. Ships with a premium travel case.
+        image:
+          url: /images/hero2.svg
+          altText: Studio Pro Headphones
+          type: ImageBlock
+        actions:
+          - label: View details
+            url: /product-studio-pro
+            showIcon: true
+            icon: arrowRight
+            iconPosition: right
+            style: secondary
+            type: Link
+        colors: bg-neutral-fg-dark
         styles:
           self:
             padding:
-              - pt-8
-              - pl-8
-              - pb-8
-              - pr-8
-            borderRadius: x-large
-            flexDirection: row
-            justifyContent: center
-            textAlign: left
-        image:
-          type: ImageBlock
-          altText: Lightning bolt symbol on red background
-          elementId: ''
-          url: /images/icon1.svg
-          styles:
-            self:
-              borderRadius: x-large
-      - title: 20x
-        subtitle: The Job Stuff
+              - pt-6
+              - pb-6
+              - pl-6
+              - pr-6
+            borderRadius: large
+      - type: FeaturedItem
+        title: Arc Travel Kit
+        subtitle: $128 · Modular organizer + smart tags
         text: >-
-          Sed ut perspiciatis unde omnis iste natus error sit voluptatem
-          accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae.
-          explicabo.
+          Built-in Bluetooth tags, compression pockets, and a detachable tech sleeve.
         image:
-          url: /images/icon2.svg
-          altText: Featured icon two
-          elementId: ''
+          url: /images/hero3.svg
+          altText: Arc Travel Kit
           type: ImageBlock
-        actions: []
-        colors: bg-neutralAlt-fg-dark
+        actions:
+          - label: View details
+            url: /product-studio-pro
+            showIcon: true
+            icon: arrowRight
+            iconPosition: right
+            style: secondary
+            type: Link
+        colors: bg-neutral-fg-dark
         styles:
           self:
             padding:
-              - pt-8
-              - pl-8
-              - pb-8
-              - pr-8
-            borderRadius: x-large
-            flexDirection: row
-            textAlign: left
-            justifyContent: center
-        type: FeaturedItem
-      - title: 200%
-        subtitle: Faster
+              - pt-6
+              - pb-6
+              - pl-6
+              - pr-6
+            borderRadius: large
+      - type: FeaturedItem
+        title: Halo Desk Set
+        subtitle: $299 · Wireless + fast charge
         text: >-
-          Sed ut perspiciatis unde omnis iste natus error sit voluptatem
-          accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae.
-          explicabo.
+          Minimal desktop essentials with magnetic cable management and 100W charging.
         image:
-          url: /images/icon3.svg
-          altText: Featured icon three
-          elementId: ''
+          url: /images/main-hero.svg
+          altText: Halo Desk Set
           type: ImageBlock
-        actions: []
-        colors: bg-neutralAlt-fg-dark
+        actions:
+          - label: View details
+            url: /product-studio-pro
+            showIcon: true
+            icon: arrowRight
+            iconPosition: right
+            style: secondary
+            type: Link
+        colors: bg-neutral-fg-dark
         styles:
           self:
             padding:
-              - pt-8
-              - pl-8
-              - pb-8
-              - pr-8
-            borderRadius: x-large
-            flexDirection: row
-        type: FeaturedItem
+              - pt-6
+              - pb-6
+              - pl-6
+              - pr-6
+            borderRadius: large
     actions:
-      - label: Get started
-        altText: ''
-        url: /
+      - label: View all products
+        url: /shop
         showIcon: false
         icon: arrowRight
         iconPosition: right
         style: primary
-        elementId: ''
         type: Button
-    badge:
-      label: This is a badge
-      color: text-primary
-      styles:
-        self:
-          textAlign: center
-      type: Badge
-    elementId: ''
-    variant: three-col-grid
+    colors: bg-light-fg-dark
+    styles:
+      self:
+        padding:
+          - pt-16
+          - pb-16
+          - pl-16
+          - pr-16
+        justifyContent: center
+  - type: ImageGallerySection
+    title:
+      text: Shop by category
+      color: text-dark
+      type: TitleBlock
+    subtitle: Curated collections built from customer intent signals.
+    images:
+      - url: /images/icon1.svg
+        altText: Audio and sound
+        type: ImageBlock
+      - url: /images/icon2.svg
+        altText: Travel and carry
+        type: ImageBlock
+      - url: /images/icon3.svg
+        altText: Desk and home
+        type: ImageBlock
+      - url: /images/hero2.svg
+        altText: Studio essentials
+        type: ImageBlock
+      - url: /images/hero3.svg
+        altText: Mobility gear
+        type: ImageBlock
+      - url: /images/main-hero.svg
+        altText: Smart accessories
+        type: ImageBlock
     colors: bg-neutral-fg-dark
     styles:
       self:
         padding:
-          - pb-16
-          - pt-16
+          - pt-12
+          - pb-12
           - pl-16
           - pr-16
         justifyContent: center
-      subtitle:
-        textAlign: center
-  - subtitle: Award winning enterprises trust us
-    images:
-      - url: /images/empathy-logo.svg
-        altText: Empathy logo
-        type: ImageBlock
-      - url: /images/wellster-logo.svg
-        altText: Wellster logo
-        type: ImageBlock
-      - url: /images/vise-logo.svg
-        altText: Vise logo
-        type: ImageBlock
-      - url: /images/telus-logo.svg
-        altText: Telus logo
-        type: ImageBlock
-      - url: /images/contenful-logo.svg
-        altText: Contentful logo
-        type: ImageBlock
-      - url: /images/sanity-logo.svg
-        altText: Sanity logo
-        type: ImageBlock
-      - url: /images/rangle-logo.svg
-        altText: Rangle logo
-        type: ImageBlock
-    motion: move-to-left
-    colors: bg-light-fg-dark
-    styles:
-      self:
-        justifyContent: center
-      subtitle:
-        textAlign: center
-    type: ImageGallerySection
-  - posts:
-      - content/pages/blog/case-study-1.md
-      - content/pages/blog/case-study-2.md
-      - content/pages/blog/case-study-3.md
-    showThumbnail: true
-    showDate: true
-    showAuthor: true
-    variant: three-col-grid
-    colors: bg-light-fg-dark
-    styles:
-      self:
-        padding:
-          - pt-16
-          - pl-16
-          - pb-16
-          - pr-16
-        justifyContent: center
-    type: FeaturedPostsSection
-    hoverEffect: move-up
-  - title: Divider
-    colors: bg-light-fg-dark
-    styles:
-      self:
-        padding:
-          - pt-7
-          - pl-7
-          - pb-7
-          - pr-7
-    type: DividerSection
-  - title:
-      text: Grow your business 10x faster
-      color: text-dark
-      styles:
-        self:
-          textAlign: center
-      type: TitleBlock
-    subtitle: This is a subtitle
-    text: |-
-      Aenean eros ipsum, interdum quis dignissim non, sollicitudin vitae nisl.
-      Aenean vel aliquet elit, at blandit ipsum. Sed eleifend felis sit amet
-      erat molestie, hendrerit malesuada justo ultrices. Nunc volutpat at erat
-      vitae interdum. Ut nec massa eget lorem blandit condimentum et at risus.
-    media:
-      title: Title of the video
-      url: /images/placeholder-video.mp4
-      controls: false
-      aspectRatio: '16:9'
-      styles:
-        self:
-          padding:
-            - pt-2
-            - pb-2
-            - pl-2
-            - pr-2
-          borderColor: border-dark
-          borderStyle: solid
-          borderWidth: 1
-          borderRadius: large
-      type: VideoBlock
-      autoplay: true
-      loop: true
-      muted: true
-    badge:
-      label: Key Benefits
-      color: text-primary
-      styles:
-        self:
-          textAlign: center
-      type: Badge
-    colors: bg-light-fg-dark
-    styles:
-      self:
-        flexDirection: col
-        justifyContent: center
-      subtitle:
-        textAlign: center
-    type: GenericSection
   - type: GenericSection
-    title:
-      text: Generic section with a video
-      color: text-dark
-      styles:
-        self:
-          textAlign: left
-      type: TitleBlock
-    subtitle: Section with a video subtitle
-    text: |-
-      Aenean eros ipsum, interdum quis dignissim non, sollicitudin vitae nisl.
-      Aenean vel aliquet elit, at blandit ipsum. Sed eleifend felis sit amet
-      erat molestie, hendrerit malesuada justo ultrices. Nunc volutpat at erat
-      vitae interdum. Ut nec massa eget lorem blandit condimentum et at risus.
-    actions: []
-    media:
-      title: Title of the video
-      url: /images/placeholder-video.mp4
-      autoplay: true
-      loop: true
-      muted: true
-      controls: false
-      aspectRatio: '16:9'
-      styles:
-        self:
-          padding:
-            - pt-2
-            - pb-2
-            - pl-2
-            - pr-2
-          borderColor: border-dark
-          borderStyle: solid
-          borderWidth: 1
-          borderRadius: large
-      type: VideoBlock
-    elementId: null
-    colors: bg-light-fg-dark
-    styles:
-      self:
-        flexDirection: row
-        justifyContent: center
-      subtitle:
-        textAlign: left
-  - title:
-      text: Social Media Management
-      color: text-dark
-      type: TitleBlock
-    subtitle: Increase your reach
-    text: >
-      A service that helps businesses to manage their social media accounts and
-      posts.
-    actions:
-      - label: Get started
-        url: /
-        icon: arrowRight
-        iconPosition: right
-        style: secondary
-        type: Button
-      - label: See Tutorials
-        url: /
-        showIcon: true
-        icon: arrowRight
-        iconPosition: right
-        style: primary
-        type: Link
-    media:
-      url: /images/hero2.svg
-      altText: Fun feature preview
-      type: ImageBlock
     badge:
-      label: This is a badge
+      label: Advanced commerce stack
       color: text-primary
       type: Badge
-    colors: bg-light-fg-dark
-    styles:
-      self:
-        alignItems: center
-    type: GenericSection
-  - title:
-      text: Business Consulting
+    title:
+      text: Built for AI merchandising and smart fulfillment
       color: text-dark
       type: TitleBlock
-    subtitle: Be in good company
-    text: >
-      A service that provides advice and guidance to startups and small
-      businesses.
+    subtitle: Every surface learns from intent and stock velocity.
+    text: |-
+      - AI size and fit guidance with real-time return prediction.
+      - Dynamic bundles and tiered pricing driven by cart intent.
+      - Multi-warehouse routing with carbon-aware fulfillment.
+      - Automated replenishment alerts and supplier scoring.
     actions:
-      - label: Get started
-        url: /
-        icon: arrowRight
-        iconPosition: right
-        style: secondary
-        type: Button
-      - label: See Tutorials
-        url: /
+      - label: See platform overview
+        url: /memberships
         showIcon: true
         icon: arrowRight
         iconPosition: right
-        style: primary
+        style: secondary
         type: Link
     media:
       url: /images/hero3.svg
-      altText: Dope design preview
+      altText: Commerce analytics dashboard
       type: ImageBlock
-    badge:
-      label: This is a badge
-      color: text-primary
-      type: Badge
     colors: bg-light-fg-dark
     styles:
       self:
         alignItems: center
         flexDirection: row-reverse
-    type: GenericSection
-  - title: Divider
+        padding:
+          - pt-16
+          - pb-16
+          - pl-16
+          - pr-16
+  - type: FeaturedItemsSection
+    title:
+      text: Experience upgrades
+      color: text-dark
+      type: TitleBlock
+    subtitle: Designed to lift conversion while feeling invisible.
+    variant: three-col-grid
+    items:
+      - type: FeaturedItem
+        title: Predictive sizing
+        subtitle: 92% accuracy on first purchase
+        text: >-
+          Fit profiles learn by category and return history to reduce exchanges.
+        image:
+          url: /images/icon1.svg
+          altText: Predictive sizing icon
+          type: ImageBlock
+        colors: bg-neutralAlt-fg-dark
+        styles:
+          self:
+            padding:
+              - pt-6
+              - pb-6
+              - pl-6
+              - pr-6
+            borderRadius: large
+      - type: FeaturedItem
+        title: One-tap checkout
+        subtitle: Stored preferences + wallet pay
+        text: >-
+          Saved delivery windows, split payments, and instant receipt routing.
+        image:
+          url: /images/icon2.svg
+          altText: Checkout icon
+          type: ImageBlock
+        colors: bg-neutralAlt-fg-dark
+        styles:
+          self:
+            padding:
+              - pt-6
+              - pb-6
+              - pl-6
+              - pr-6
+            borderRadius: large
+      - type: FeaturedItem
+        title: Adaptive bundles
+        subtitle: 18% higher AOV on average
+        text: >-
+          Bundle recommendations adjust by seasonality, local inventory, and intent.
+        image:
+          url: /images/icon3.svg
+          altText: Bundle icon
+          type: ImageBlock
+        colors: bg-neutralAlt-fg-dark
+        styles:
+          self:
+            padding:
+              - pt-6
+              - pb-6
+              - pl-6
+              - pr-6
+            borderRadius: large
     colors: bg-light-fg-dark
     styles:
       self:
         padding:
-          - pt-7
-          - pl-7
-          - pb-7
-          - pr-7
-    type: DividerSection
+          - pt-16
+          - pb-16
+          - pl-16
+          - pr-16
+        justifyContent: center
   - type: CarouselSection
-    title: null
-    subtitle: What our customers say about us
-    items:
-      - title: >-
-          “A designer knows he has achieved perfection not when there is nothing
-          left to add, but when there is nothing left to take away.”
-        tagline: Testimonial 1
-        subtitle: 'Maria Walters, Company'
-        text: >-
-          Sed ut perspiciatis unde omnis iste natus error sit voluptatem
-          accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae.
-          explicabo.
-        image:
-          url: /images/person-placeholder-light.png
-          altText: Maria Walters
-          styles:
-            self:
-              borderRadius: full
-          type: ImageBlock
-        actions: []
-        colors: bg-neutralAlt-fg-dark
-        styles:
-          self:
-            padding:
-              - pt-9
-              - pb-9
-              - pl-9
-              - pr-9
-            textAlign: left
-            borderRadius: large
-            flexDirection: row
-            justifyContent: center
-        type: FeaturedItem
-      - title: >-
-          "Design is a plan for arranging elements in such a way as best to accomplish a particular purpose."
-        tagline: Testimonial 2
-        subtitle: 'John Doe, Company'
-        text: >-
-          Sed ut perspiciatis unde omnis iste natus error sit voluptatem
-          accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae.
-          explicabo.
-        image:
-          url: /images/person-placeholder-light.png
-          altText: John Doe
-          styles:
-            self:
-              borderRadius: full
-          type: ImageBlock
-        actions: []
-        colors: bg-neutralAlt-fg-dark
-        styles:
-          self:
-            padding:
-              - pt-9
-              - pb-9
-              - pl-9
-              - pr-9
-            textAlign: left
-            borderRadius: large
-            flexDirection: row
-            justifyContent: center
-        type: FeaturedItem
-      - title: >-
-          "Design is how it works, how it functions. Good design doesn't just make a product aesthetically pleasing, it makes it a pleasure to use."
-        tagline: Testimonial 3
-        subtitle: 'Maria Walters, Company'
-        text: >-
-          Sed ut perspiciatis unde omnis iste natus error sit voluptatem
-          accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae.
-          explicabo.
-        image:
-          url: /images/person-placeholder-light.png
-          altText: Maria Walters
-          styles:
-            self:
-              borderRadius: full
-          type: ImageBlock
-        actions: []
-        colors: bg-neutralAlt-fg-dark
-        styles:
-          self:
-            padding:
-              - pt-9
-              - pb-9
-              - pl-9
-              - pr-9
-            textAlign: left
-            borderRadius: large
-            flexDirection: row
-            justifyContent: center
-        type: FeaturedItem
-      - title: >-
-          “A designer knows he has achieved perfection not when there is nothing
-          left to add, but when there is nothing left to take away.”
-        tagline: Testimonial 4
-        subtitle: 'Maria Walters, Company'
-        text: >-
-          Sed ut perspiciatis unde omnis iste natus error sit voluptatem
-          accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae.
-          explicabo.
-        image:
-          url: /images/person-placeholder-light.png
-          altText: Maria Walters
-          styles:
-            self:
-              borderRadius: full
-          type: ImageBlock
-        actions: []
-        colors: bg-neutralAlt-fg-dark
-        styles:
-          self:
-            padding:
-              - pt-9
-              - pb-9
-              - pl-9
-              - pr-9
-            textAlign: left
-            borderRadius: large
-            flexDirection: row
-            justifyContent: center
-        type: FeaturedItem
-      - title: >-
-          "Design can be art. Design can be aesthetics. Design is so simple, that's why it is so complicated."
-        tagline: Testimonial 5
-        subtitle: 'Jane Walters, Company'
-        text: >-
-          Sed ut perspiciatis unde omnis iste natus error sit voluptatem
-          accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae.
-          explicabo.
-        image:
-          url: /images/person-placeholder-light.png
-          altText: Maria Walters
-          styles:
-            self:
-              borderRadius: full
-          type: ImageBlock
-        actions: []
-        colors: bg-neutralAlt-fg-dark
-        styles:
-          self:
-            padding:
-              - pt-9
-              - pb-9
-              - pl-9
-              - pr-9
-            textAlign: left
-            borderRadius: large
-            flexDirection: row
-            justifyContent: center
-        type: FeaturedItem
-      - title: >-
-          “Quote from some important person goes right here. I love using Netlify Create.”
-        tagline: Testimonial 6
-        subtitle: 'Jane Doe, Company'
-        text: >-
-          Sed ut perspiciatis unde omnis iste natus error sit voluptatem
-          accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae.
-          explicabo.
-        image:
-          url: /images/img-placeholder-dark.png
-          altText: Jane Doe
-          styles:
-            self:
-              borderRadius: full
-          type: ImageBlock
-        actions: []
-        colors: bg-dark-fg-light
-        styles:
-          self:
-            padding:
-              - pt-9
-              - pb-9
-              - pl-9
-              - pr-9
-            textAlign: left
-            borderRadius: large
-            flexDirection: row
-            justifyContent: center
-        type: FeaturedItem
-    elementId: null
+    title:
+      text: Customer stories
+      color: text-dark
+      type: TitleBlock
+    subtitle: Premium brands scaling with Aetherline Commerce.
     variant: next-prev-nav
+    items:
+      - type: FeaturedItem
+        title: "Our conversion rate jumped 28% in six weeks."
+        subtitle: Mira L., Chief Digital Officer at Solace Audio
+        text: >-
+          The AI merchandising insights surfaced products we didn't expect to win,
+          and fulfillment automation handled the surge without delays.
+        image:
+          url: /images/avatar1.svg
+          altText: Mira L.
+          type: ImageBlock
+        colors: bg-neutral-fg-dark
+        styles:
+          self:
+            padding:
+              - pt-8
+              - pb-8
+              - pl-8
+              - pr-8
+            borderRadius: large
+      - type: FeaturedItem
+        title: "Returns dropped by 19% after we launched fit guidance."
+        subtitle: Jordan K., VP of Ecommerce at Orbit Outfitters
+        text: >-
+          Aetherline's predictive sizing let us ship fewer swaps and keep shoppers confident.
+        image:
+          url: /images/avatar2.svg
+          altText: Jordan K.
+          type: ImageBlock
+        colors: bg-neutral-fg-dark
+        styles:
+          self:
+            padding:
+              - pt-8
+              - pb-8
+              - pl-8
+              - pr-8
+            borderRadius: large
+      - type: FeaturedItem
+        title: "Same-day fulfillment is now our default."
+        subtitle: Ren S., Logistics Director at Signal Labs
+        text: >-
+          The routing engine automatically selects the closest sustainable node and carrier.
+        image:
+          url: /images/avatar3.svg
+          altText: Ren S.
+          type: ImageBlock
+        colors: bg-neutral-fg-dark
+        styles:
+          self:
+            padding:
+              - pt-8
+              - pb-8
+              - pl-8
+              - pr-8
+            borderRadius: large
+    colors: bg-neutralAlt-fg-dark
+    styles:
+      self:
+        padding:
+          - pt-16
+          - pb-16
+          - pl-16
+          - pr-16
+        justifyContent: center
+  - type: FeaturedItemsSection
+    title:
+      text: Memberships that scale with demand
+      color: text-dark
+      type: TitleBlock
+    subtitle: Priority access, concierge support, and AI merchandising credits.
+    variant: two-col-grid
+    items:
+      - type: FeaturedItem
+        title: Studio Member
+        subtitle: Early access + 48-hour delivery
+        text: >-
+          Exclusive drops, extended warranty, and seasonal bundles.
+        actions:
+          - label: Explore memberships
+            url: /memberships
+            showIcon: true
+            icon: arrowRight
+            iconPosition: right
+            style: secondary
+            type: Link
+        colors: bg-neutral-fg-dark
+        styles:
+          self:
+            padding:
+              - pt-8
+              - pb-8
+              - pl-8
+              - pr-8
+            borderRadius: large
+      - type: FeaturedItem
+        title: Enterprise Partner
+        subtitle: Dedicated merchandising and API access
+        text: >-
+          Custom catalogs, integration support, and advanced analytics for global teams.
+        actions:
+          - label: Talk to sales
+            url: /support
+            showIcon: true
+            icon: arrowRight
+            iconPosition: right
+            style: secondary
+            type: Link
+        colors: bg-neutral-fg-dark
+        styles:
+          self:
+            padding:
+              - pt-8
+              - pb-8
+              - pl-8
+              - pr-8
+            borderRadius: large
     colors: bg-light-fg-dark
     styles:
       self:
+        padding:
+          - pt-16
+          - pb-16
+          - pl-16
+          - pr-16
         justifyContent: center
-      subtitle:
-        textAlign: center
-  - title:
-      text: List of features here
-      color: text-primary
-      styles:
-        self:
-          textAlign: center
+  - type: FeaturedItemsSection
+    title:
+      text: FAQ
+      color: text-dark
       type: TitleBlock
-    subtitle: Featured items section subtitle
+    subtitle: Everything needed to launch quickly.
+    variant: toggle-list
     items:
-      - title: Feature Item One
-        tagline: This is the tagline
-        subtitle: This is the item subtitle
-        text: |
-          Follow the tutorial to build your first Netlify Create site.
-        image:
-          url: /images/abstract-feature1.svg
-          altText: Placeholder Image
-          styles:
-            self:
-              borderRadius: x-large
-          type: ImageBlock
-        colors: bg-light-fg-dark
-        styles:
-          self:
-            padding:
-              - pt-8
-              - pl-8
-              - pb-8
-              - pr-8
-            borderRadius: x-large
-            flexDirection: col
-        type: FeaturedItem
-      - title: Feature Item Two
-        tagline: This is the tagline
-        subtitle: This is the item subtitle
-        text: |
-          Follow the tutorial to build your first awesome Netlify Create site.
-        image:
-          url: /images/abstract-feature2.svg
-          altText: Placeholder image
-          styles:
-            self:
-              borderRadius: x-large
-          type: ImageBlock
-        colors: bg-light-fg-dark
-        styles:
-          self:
-            padding:
-              - pt-8
-              - pl-8
-              - pb-8
-              - pr-8
-            borderRadius: x-large
-            flexDirection: col
-        type: FeaturedItem
-      - title: Feature Item Three
-        tagline: This is the tagline
-        subtitle: This is the item subtitle
-        text: |
-          Learn from the tutorial and build your first awesome Netlify Create site.
-        image:
-          url: /images/abstract-feature1.svg
-          altText: Placeholder image
-          styles:
-            self:
-              borderRadius: x-large
-          type: ImageBlock
-        colors: bg-light-fg-dark
-        styles:
-          self:
-            padding:
-              - pt-8
-              - pl-8
-              - pb-8
-              - pr-8
-            borderRadius: x-large
-            flexDirection: col
-        type: FeaturedItem
-    variant: three-col-grid
+      - type: FeaturedItem
+        title: How fast is fulfillment?
+        text: >-
+          Same-day fulfillment is available in 28 metros, with next-day coverage in 120+ regions.
+      - type: FeaturedItem
+        title: Can Aetherline handle global inventory?
+        text: >-
+          Yes. The control plane supports multi-warehouse routing, duties optimization, and carrier scoring.
+      - type: FeaturedItem
+        title: Do you support returns automation?
+        text: >-
+          Automated returns include instant credits, QR codes, and smart resale routing.
+      - type: FeaturedItem
+        title: What integrations are available?
+        text: >-
+          Integrations include analytics, ERP, carrier APIs, and headless storefront frameworks.
     colors: bg-neutral-fg-dark
     styles:
       self:
         padding:
           - pt-16
-          - pl-8
           - pb-16
-          - pr-8
+          - pl-16
+          - pr-16
         justifyContent: center
-      subtitle:
-        textAlign: center
-    type: FeaturedItemsSection
-  - title:
-      text: Generic Section With A Form
+  - type: GenericSection
+    title:
+      text: Ready to launch the next flagship store?
       color: text-dark
       type: TitleBlock
-    subtitle: Section with a form subtitle
-    text: |-
-      Aenean eros ipsum, interdum quis dignissim non, sollicitudin vitae nisl.
-      Aenean vel aliquet elit, at blandit ipsum. Sed eleifend felis sit amet
-      erat molestie, hendrerit malesuada justo ultrices. Nunc volutpat at erat
-      vitae interdum. Ut nec massa eget lorem blandit condimentum et at risus.
-    media:
-      fields:
-        - name: name
-          label: Name
-          hideLabel: true
-          placeholder: Your name
-          isRequired: true
-          width: full
-          type: TextFormControl
-        - name: email
-          label: Email
-          hideLabel: true
-          placeholder: Your email
-          isRequired: true
-          width: full
-          type: EmailFormControl
-        - name: message
-          label: Message
-          hideLabel: true
-          placeholder: Your message
-          width: full
-          type: TextareaFormControl
-      elementId: contact-form
-      styles:
-        self:
-          padding:
-            - pt-6
-            - pb-6
-            - pl-6
-            - pr-6
-          borderColor: border-dark
-          borderStyle: solid
-          borderWidth: 1
-          borderRadius: large
-      type: FormBlock
-      submitButton:
-        type: SubmitButtonFormControl
-        label: Submit
-        showIcon: false
+    subtitle: Go live in days with a storefront built for high-intent customers.
+    actions:
+      - label: Start shopping
+        url: /shop
+        showIcon: true
         icon: arrowRight
         iconPosition: right
         style: primary
-        elementId: null
-    badge:
-      label: Contact Us
-      color: text-primary
-      type: Badge
+        type: Button
+      - label: Contact the team
+        url: /support
+        showIcon: false
+        icon: arrowRight
+        iconPosition: right
+        style: secondary
+        type: Button
+    media:
+      url: /images/main-hero.svg
+      altText: Launch readiness preview
+      type: ImageBlock
     colors: bg-light-fg-dark
-    type: GenericSection
+    styles:
+      self:
+        alignItems: center
+        flexDirection: row
+        padding:
+          - pt-16
+          - pb-16
+          - pl-16
+          - pr-16
 seo:
-  metaTitle: Home - Demo site
-  metaDescription: This demo site is built with Netlify Create.
+  metaTitle: Aetherline Commerce - Premium Ecommerce Experience
+  metaDescription: AI-personalized ecommerce storefront with advanced fulfillment, memberships, and smart merchandising.
   socialImage: /images/main-hero.jpg
   type: Seo
 type: PageLayout
